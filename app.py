@@ -16,7 +16,7 @@ if meal_input:
         tip = dollars * percent
         total = dollars + tip
         per_person = total / split_ways
-        st.success(f"Leave **${tip:.2f}**
+        st.success(f"Leave **${tip:.2f}** tip")
         st.write(f"**Total Bill:** ${total:.2f}")
         if split_ways > 1:
           st.write(f"**Per Person:** ${per_person:.2f}")
