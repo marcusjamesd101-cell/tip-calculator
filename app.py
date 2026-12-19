@@ -7,7 +7,7 @@ st.title("Family Tip Calculator")
 
 meal_input = st.text_input("How much was your meal?", value="$25.00")
 tip_percent = st.slider("What percent tip would you like to leave?", 0, 35, 18)
-split_ways = st.number_input("Split between how many people?", min value=1, value=1, step=1)
+split_ways = st.number_input("Split between how many people?", min_value=1, value=1, step=1)
 
 if meal_input:
     try:
